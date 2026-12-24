@@ -1,0 +1,5 @@
+secrets.yaml
+house-alarm.conf
+*.csv
+.esphome/
+__pycache__/

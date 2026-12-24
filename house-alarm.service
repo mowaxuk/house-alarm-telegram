@@ -1,0 +1,15 @@
+[Unit]
+Description=House alarm to Telegram
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=youruser
+ExecStart=/usr/bin/python3 -I -u /opt/house-alarm/house_alarm_watch.py
+StateDirectory=house-alarm
+Restart=always
+RestartSec=10
+MemoryMax=120M
+
+[Install]
+WantedBy=multi-user.target

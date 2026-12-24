@@ -1,0 +1,9 @@
+# Copy to /etc/house-alarm.conf, owned by the user the service runs as, and chmod 600 it.
+TELEGRAM_TOKEN=your-bot-token
+TELEGRAM_CHAT_ID=your-chat-id
+ESP_URL=http://192.0.2.10/binary_sensor/house_alarm
+# Optional: leave empty for messages without pictures. Any web address that returns a live JPEG. This is the Frigate style.
+CAMERA_URL=http://192.0.2.20:5000/api/your_camera/latest.jpg
+HISTORY_FILE=/var/lib/house-alarm/alarm-history.csv
+# 1 = every message is labelled as a test. Set to 0 once it's on the panel.
+DESK_TEST=1
